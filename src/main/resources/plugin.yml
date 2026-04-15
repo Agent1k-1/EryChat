@@ -1,0 +1,5 @@
+name: EryChat
+version: '${project.version}'
+main: com.erydevs.EryChat
+api-version: '1.16'
+softdepend: [PlaceholderAPI]
